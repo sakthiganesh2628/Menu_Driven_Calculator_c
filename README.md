@@ -79,7 +79,7 @@ Result = 30.00
 
 **Institution:** Bannari Amman Institute of Technology
 
-**Author:** [Your Name]
+**Author:** sakthiganesh s
 
 **Academic Year:** 2026–2027
 
